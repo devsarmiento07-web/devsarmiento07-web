@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/TU-LINKEDIN/](http://linkedin.com/in/juan-sarmiento-4a86a3417/)">
+  <a href="http://linkedin.com/in/juan-sarmiento-4a86a3417/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/Location-Argentina-38BDF8?style=for-the-badge&logoColor=white" alt="Argentina" />
